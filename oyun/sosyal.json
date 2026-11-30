@@ -1,7 +1,7 @@
 {
   "hesaplar": [
     {"id": "instagram", "ad": "Instagram", "url": "https://www.instagram.com/urbantransitgame/"},
-    {"id": "x", "ad": "X", "url": "https://x.com/urbantransitgam"},
+    {"id": "x", "ad": "X", "url": "https://x.com/urbantransit_en"},
     {"id": "youtube", "ad": "YouTube", "url": "https://www.youtube.com/@urbantransitgame"}
   ],
   "kodlar": [

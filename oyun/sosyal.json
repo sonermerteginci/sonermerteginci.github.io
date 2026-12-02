@@ -9,6 +9,6 @@
     {"h": "61d70f06cdfa5ce3fff86f67c273f488e97230536707db0bd497732b5cba5cc0", "tur": "para", "miktar": 50000, "kaynak": "x", "bitis": ""},
     {"h": "90b8d750415c641d0cc5b81c98a27eb35b032dfbd673f28d1236718ed08d6b83", "tur": "para", "miktar": 50000, "kaynak": "youtube", "bitis": ""},
     {"h": "439ba7cc546ec041caf46d8c0ca83a013a3281197c53a10f91267f37a2d6245a", "tur": "para", "miktar": 1000, "kaynak": "inceleme", "bitis": "2027-01-31"},
-    {"h": "5c71c4d82af886140499bb2b11c9c1d7b65505759fa9e171b75da47c20bae580", "tur": "elmas", "miktar": 500, "kaynak": "ozel-500-1202", "bitis": "2026-12-31"}
+    {"h": "5c71c4d82af886140499bb2b11c9c1d7b65505759fa9e171b75da47c20bae580", "tur": "elmas", "miktar": 500, "kaynak": "ozel-500-1202", "bitis": "2026-12-01"}
   ]
 }

@@ -10,6 +10,7 @@
     {"h": "90b8d750415c641d0cc5b81c98a27eb35b032dfbd673f28d1236718ed08d6b83", "tur": "para", "miktar": 50000, "kaynak": "youtube", "bitis": ""},
     {"h": "eb15d824919d2df8ecb43ae94bc325b4771d256b3802c21dabe645b15bdea5c6", "tur": "elmas", "miktar": 100, "kaynak": "ankur-1", "bitis": "2026-12-12"},
 {"h": "daf6f5d76408c52f23af019600aeb60c7012c31c61ff0cab6256ca053a3c1c93", "tur": "elmas", "miktar": 5000, "kaynak": "ankur-elmas-1212", "bitis": "2026-12-13"},
-{"h": "2cef7e7768a5c6899c121632d6c45f85b249ab9c6dd2bf58ec51e09ce94151b1", "tur": "para", "miktar": 250000, "kaynak": "ankur-para-1212", "bitis": "2026-12-13"}
+{"h": "2cef7e7768a5c6899c121632d6c45f85b249ab9c6dd2bf58ec51e09ce94151b1", "tur": "para", "miktar": 250000, "kaynak": "ankur-para-1212", "bitis": "2026-12-13"},
+{"h": "9e2ba411bed5260ed1f4068a6b1d7e7254b29301899efafad0b259c8d90a2b01", "tur": "para", "miktar": 50000, "kaynak": "ozel-para-1214", "bitis": "2026-12-31"}
   ]
 }
